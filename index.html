@@ -337,5 +337,38 @@ function renderCart(){const items=cartItems();document.getElementById("cartCount
 function delItem(k){delete cart[k];renderCart()}
 buildMenus();renderTabs();renderGrid();renderHotGrid();renderCart();
 </script>
+<!-- 毛語嚴選官網首頁：靜態商品連結區塊（SEO wave 2 收尾）
+     用途：讓首頁本身直接連到 14 個商品頁 + 6 個分類頁，Google／AI 爬蟲不用跑 JS 就能順著連結收錄全部頁面。
+     插入位置：正式站 index.html 的 </body> 之前（頁尾之後即可），或 Space 版首頁最下方。
+     連結已於 2026-12-22 對照 wave2 sitemap.xml（21 個網址）逐一核對，名稱取自各頁 <title>。 -->
+<section id="product-directory" style="max-width:1100px;margin:0 auto;padding:28px 20px 36px;font-family:inherit;line-height:1.9">
+  <h2 style="font-size:20px;margin:0 0 10px">全部商品</h2>
+  <nav aria-label="商品分類" style="margin-bottom:14px">
+    <strong>依分類逛：</strong>
+    <a href="/category/jerky.html">雞肉乾</a>・
+    <a href="/category/fresh.html">鮮食</a>・
+    <a href="/category/sea.html">海味</a>・
+    <a href="/category/chew.html">啃咬</a>・
+    <a href="/category/floss.html">肉鬆</a>・
+    <a href="/category/supplies.html">用品</a>
+  </nav>
+  <nav aria-label="全部商品頁" style="display:flex;flex-wrap:wrap;gap:6px 18px">
+    <a href="/products/jerky.html">手作雞肉乾</a>
+    <a href="/products/thin.html">薄片雞肉乾</a>
+    <a href="/products/fresh.html">手作鮮食包</a>
+    <a href="/products/milkfish.html">虱目魚柳乾</a>
+    <a href="/products/capelin.html">柳葉魚乾</a>
+    <a href="/products/gizzard.html">嘣嘎脆雞胗乾</a>
+    <a href="/products/ducktrachea.html">鴨氣管</a>
+    <a href="/products/drumstick.html">化骨雞腿</a>
+    <a href="/products/flosschicken.html">原味雞肉鬆</a>
+    <a href="/products/flossshrimp.html">海陸火燒蝦雞肉鬆</a>
+    <a href="/products/flossmilkfish.html">海之味虱目魚肉鬆</a>
+    <a href="/products/wipes.html">寵物濕紙巾</a>
+    <a href="/products/cassava.html">木薯砂</a>
+    <a href="/products/tofu.html">豆腐砂</a>
+  </nav>
+</section>
+
 </body>
 </html>
