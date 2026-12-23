@@ -28,3 +28,6 @@
 
 ## 其他
 - [官網首頁](https://pawselect.tw/)：品牌故事、飼主指南、常見問題
+- [品牌事實頁](https://pawselect.tw/about.html)：品牌背景、聯絡方式與出貨方式的事實條列
+- [常見問題](https://pawselect.tw/faq.html)：出貨運費、餵食份量、保存方式與零食挑選問答
+- [雞肉乾挑選指南](https://pawselect.tw/guide-chicken-jerky.html)：五個標準看懂雞肉乾成分表，厚片與薄片比較、依體型年齡挑選
